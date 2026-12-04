@@ -1,32 +1,32 @@
-# ICCOA CarLink Cluster — UNI‑V 优化版
+# ICCOA CarLink Cluster · UNI-V 优化版
 
-> **Fork 来源：** [jiuyueji/iccoacarlink-cluster（Gitee）](https://gitee.com/jiuyueji/iccoacarlink-cluster)
+为长安 UNI-V 提供 ICCOA 手机互联、仪表副屏飞屏和主屏悬浮快捷操作。此仓库发布优化版 APK 和版本说明。项目 fork 自 [Gitee 上的 jiuyueji/iccoacarlink-cluster](https://gitee.com/jiuyueji/iccoacarlink-cluster)。
 
-本仓库用于发布面向长安 UNI‑V 的 CarlinkCluster 修改版 APK 和版本说明。上游项目源码仍位于 Gitee；此 GitHub 仓库发布的是修改版安装包，不是 Gitee 源码镜像。
+![项目总览，展示 ICCOA 中控和仪表副屏的关系](docs/images/01-overview.png)
 
-## 下载
+## 下载与更新
 
-请从 [Releases](https://github.com/RicardoQuan/iccoacarlink-cluster/releases/latest) 下载 `CarlinkCluster-UNI-V-optimized.apk`。
+**v44** 在「设置 → 在线升级」中打开 GitHub 最新发布页。若车机无法启动浏览器，会显示可复制的链接。当前仓库需要有访问权限的 GitHub 账号，登录后在发布页的 **Assets** 下载 APK。 [下载最新版](https://github.com/RicardoQuan/iccoacarlink-cluster/releases/latest)
 
-最新版本：**v11**
+- 安装包 `CarlinkCluster-UNI-V-optimized.apk`
+- 应用包名 `com.syncore.carlink`
+- v44 SHA-256 `3E37FF6A679D9267124AC7541C301D082757668DB8AAA5AE024FCE59B113A24F`
 
-- 包名：`com.syncore.carlink`
-- SHA‑256：`879BFC77AF321016976C661B6B7551BCF7C2E764D35103CE68FD0338EEC36297`
+使用同一签名的优化版可直接覆盖安装。从原版迁移时，请先备份设置，卸载原版后再安装优化版。
 
-## 修改内容
+## 特色功能
 
-- 主屏加入 36dp 空心圆快捷控制，可在屏幕上拖动，位置会在重新进入互联页后恢复。
-- 四向菜单采用白色图标，围绕小圆居中；方向可在设置中绑定。
-- 下键退出会请求车机停止当前投屏应用，停止 CarLink/ShareLink 后台服务、移除应用任务并结束本机互联进程。
-- 增加副屏画面适配选项和飞屏恢复看门狗；调整音频焦点变化时的 PCM 播放行为。
+- **仪表画面适配**提供全屏、避让和自定义配置。可独立调整缩放、留白和裁剪，给空白区域导入背景照片。
+- **测试副屏**预览当前互联主屏。暂时没有视频时显示示例，拖动参数时实时更新。
+- **六键悬浮菜单**支持拖动与位置记忆。启用的动作均匀分布，可自定义快捷键，设置键始终可用。
+- **飞屏诊断**记录副屏识别、视频首帧和重试信息，设置页和悬浮菜单都可打开。
 
-## 兼容与验证
+![仪表画面配置和实时预览](docs/images/02-instrument-profiles.png)
 
-- 测试车型：长安 UNI‑V 2022 款；手机：vivo X200s / OriginOS 7。
-- 修改版在 Huawei DBY‑W09 测试设备上通过 ICCOA 连接验证。
-- v11 退出时车机 `stopApp` 返回 `accepted=true`；用户确认车机返回桌面且后台清理生效。本机 CarlinkCluster 服务和进程在 15 秒后仍未重启。
-- APK 使用本项目本地签名；与原版签名不同。安装原版用户需先备份设置并卸载原版，再安装此修改版。之后同签名更新可直接覆盖安装。
+![可拖动的六键悬浮菜单与默认动作](docs/images/03-floating-shortcuts.png)
 
-## 上游
+![GitHub 在线升级入口和飞屏诊断日志](docs/images/04-update-and-logs.png)
 
-- [Gitee：jiuyueji/iccoacarlink-cluster](https://gitee.com/jiuyueji/iccoacarlink-cluster)
+## 验证范围
+
+已有长安 UNI-V 2022 款、vivo X200s / OriginOS 7 和 Huawei DBY-W09 平板的测试记录。v43 在平板验证了测试副屏持续显示及实时调整。v44 已通过 APK 对齐、签名和版本号检查，新升级入口的实车点击待确认。
