@@ -6,11 +6,11 @@
 
 ## 下载与更新
 
-**v44** 在「设置 → 在线升级」中打开 GitHub 最新发布页。若车机无法启动浏览器，会显示可复制的链接。当前仓库需要有访问权限的 GitHub 账号，登录后在发布页的 **Assets** 下载 APK。 [下载最新版](https://github.com/RicardoQuan/iccoacarlink-cluster/releases/latest)
+**v45** 在「设置 → 在线升级」中打开最新 APK 的下载链接。仓库已公开，下载无需登录。下载后打开 APK 完成安装。若车机无法启动浏览器，会显示可复制的链接。 [直接下载最新版 APK](https://github.com/RicardoQuan/iccoacarlink-cluster/releases/latest/download/CarlinkCluster-UNI-V-optimized.apk) · [查看版本记录](https://github.com/RicardoQuan/iccoacarlink-cluster/releases)
 
 - 安装包 `CarlinkCluster-UNI-V-optimized.apk`
 - 应用包名 `com.syncore.carlink`
-- v44 SHA-256 `3E37FF6A679D9267124AC7541C301D082757668DB8AAA5AE024FCE59B113A24F`
+- v45 SHA-256 `AE62B8893DB9CA8893E9E175903E647DAEFC4BF42FFDAB3DBDD0DA751403B82B`
 
 使用同一签名的优化版可直接覆盖安装。从原版迁移时，请先备份设置，卸载原版后再安装优化版。
 
@@ -29,4 +29,4 @@
 
 ## 验证范围
 
-已有长安 UNI-V 2022 款、vivo X200s / OriginOS 7 和 Huawei DBY-W09 平板的测试记录。v43 在平板验证了测试副屏持续显示及实时调整。v44 已通过 APK 对齐、签名和版本号检查，新升级入口的实车点击待确认。
+已有长安 UNI-V 2022 款、vivo X200s / OriginOS 7 和 Huawei DBY-W09 平板的测试记录。v43 在平板验证了测试副屏持续显示及实时调整。v45 已通过 APK 对齐、签名和版本号检查，实车点击升级入口待确认。
